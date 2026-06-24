@@ -1,0 +1,6 @@
+@AmazeCareWebApi_HostAddress = http://localhost:5198
+
+GET {{AmazeCareWebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

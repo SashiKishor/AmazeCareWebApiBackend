@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AmazeCarenUnitTest/AmazeCarenUnitTest.csproj" Id="41f0831a-b66f-4563-b45c-4fd3008ed1c6" />
+  <Project Path="AmazeCareWebApi/AmazeCareWebApi.csproj" />
+</Solution>
